@@ -1,0 +1,528 @@
+{
+  "id": 0,
+  "config": "{\"version\": \"5.59\", \"themeCollection\": {\"baseTheme\": {\"name\": \"CY24SU10\", \"version\": \"5.59\", \"type\": 2}, \"customTheme\": {\"name\": \"FordGoBikeTheme.json\", \"version\": \"5.59\", \"type\": 1}}, \"activeSectionIndex\": 0, \"defaultDrillFilterOtherVisuals\": true, \"linguisticSchemaSyncVersion\": 2, \"settings\": {\"useNewFilterPaneExperience\": true, \"allowChangeFilterTypes\": true, \"useStylableVisualContainerHeader\": true, \"queryLimitOption\": 6, \"exportDataMode\": 1, \"useDefaultAggregateDisplayName\": true}}",
+  "layoutOptimization": 0,
+  "resourcePackages": [
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "CY24SU10",
+            "path": "BaseThemes/CY24SU10.json",
+            "type": 202
+          }
+        ],
+        "name": "SharedResources",
+        "type": 2
+      }
+    },
+    {
+      "resourcePackage": {
+        "disabled": false,
+        "items": [
+          {
+            "name": "FordGoBikeTheme.json",
+            "path": "FordGoBikeTheme.json",
+            "type": 201
+          },
+          {
+            "name": "ford_logo.png",
+            "path": "ford_logo.png",
+            "type": 100
+          }
+        ],
+        "name": "RegisteredResources",
+        "type": 1
+      }
+    }
+  ],
+  "sections": [
+    {
+      "id": 0,
+      "name": "ReportSectionOverview",
+      "displayName": "1. Executive Overview",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "ordinal": 0,
+      "visualContainers": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "width": 1280.0,
+          "height": 86.0,
+          "tabOrder": 999,
+          "config": "{\"name\": \"df82dc7b367049fe9d53\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 0, \"width\": 1280, \"height\": 86, \"tabOrder\": 999}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"\"}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 0.0,
+          "y": 86.0,
+          "z": 1.0,
+          "width": 184.0,
+          "height": 634.0,
+          "tabOrder": 999,
+          "config": "{\"name\": \"82adc79db60547018010\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 86, \"z\": 1, \"width\": 184, \"height\": 634, \"tabOrder\": 999}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"\"}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A3063'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 14.0,
+          "y": 12.0,
+          "z": 100.0,
+          "width": 146.0,
+          "height": 62.0,
+          "tabOrder": 0,
+          "config": "{\"name\": \"72bfd5548e8241819b12\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 14, \"y\": 12, \"z\": 100, \"width\": 146, \"height\": 62, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"image\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"imageUrl\": {\"expr\": {\"ResourcePackageItem\": {\"PackageName\": \"RegisteredResources\", \"PackageType\": 1, \"ItemName\": \"ford_logo.png\"}}}}}], \"imageScaling\": [{\"properties\": {\"imageScalingType\": {\"expr\": {\"Literal\": {\"Value\": \"'Fit'\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 170.0,
+          "y": 14.0,
+          "z": 200.0,
+          "width": 516.0,
+          "height": 58.0,
+          "tabOrder": 1,
+          "config": "{\"name\": \"47a0a815bd5b4774866d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 170, \"y\": 14, \"z\": 200, \"width\": 516, \"height\": 58, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Ford Gobike Dashboard Analytic\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"16.5pt\", \"color\": \"#FFFFFF\"}}]}, {\"textRuns\": [{\"value\": \"159.590 Perjalanan  \\u2022  330 Stasiun  \\u2022  4.618 Unit Armada  \\u2022  3 Wilayah Bay Area\", \"textStyle\": {\"fontSize\": \"8.5pt\", \"color\": \"#BFDBFE\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 700.0,
+          "y": 8.0,
+          "z": 300.0,
+          "width": 348.0,
+          "height": 70.0,
+          "tabOrder": 2,
+          "config": "{\"name\": \"d6821eecb5d14f71a39f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 700, \"y\": 8, \"z\": 300, \"width\": 348, \"height\": 70, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Region\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Region\"}, \"Name\": \"fordgobike_cleaned.Region\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'HorizontalList'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'WILAYAH'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1D4ED8'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0E468F'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_region\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1058.0,
+          "y": 8.0,
+          "z": 400.0,
+          "width": 208.0,
+          "height": 70.0,
+          "tabOrder": 3,
+          "config": "{\"name\": \"0f139be2354442cab6b9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1058, \"y\": 8, \"z\": 400, \"width\": 208, \"height\": 70, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.user_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"user_type\"}, \"Name\": \"fordgobike_cleaned.user_type\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'HorizontalList'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'TIPE PENGGUNA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1D4ED8'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0E468F'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_usertype\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 96.0,
+          "z": 500.0,
+          "width": 164.0,
+          "height": 124.0,
+          "tabOrder": 4,
+          "config": "{\"name\": \"1a43878d815a456ab991\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 96, \"z\": 500, \"width\": 164, \"height\": 124, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.bike_share_for_all_trip\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"bike_share_for_all_trip\"}, \"Name\": \"fordgobike_cleaned.bike_share_for_all_trip\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PROGRAM BSFA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_bsfa\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 230.0,
+          "z": 600.0,
+          "width": 164.0,
+          "height": 160.0,
+          "tabOrder": 5,
+          "config": "{\"name\": \"3cab1595e6ff4b528e14\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 230, \"z\": 600, \"width\": 164, \"height\": 160, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.member_gender\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"member_gender\"}, \"Name\": \"fordgobike_cleaned.member_gender\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'GENDER'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_gender\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 400.0,
+          "z": 700.0,
+          "width": 164.0,
+          "height": 298.0,
+          "tabOrder": 6,
+          "config": "{\"name\": \"9be9472a498048c3bb31\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 400, \"z\": 700, \"width\": 164, \"height\": 298, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Age_Group\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Age_Group\"}, \"Name\": \"fordgobike_cleaned.Age_Group\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'KELOMPOK USIA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_age\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 196.0,
+          "y": 96.0,
+          "z": 3000.0,
+          "width": 204.0,
+          "height": 88.0,
+          "tabOrder": 10,
+          "config": "{\"name\": \"8d6b7f5cdcb1456ebcda\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 196, \"y\": 96, \"z\": 3000, \"width\": 204, \"height\": 88, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Total Trips\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}, \"Name\": \"fordgobike_cleaned.Total Trips\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Total Perjalanan'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 412.0,
+          "y": 96.0,
+          "z": 4000.0,
+          "width": 204.0,
+          "height": 88.0,
+          "tabOrder": 11,
+          "config": "{\"name\": \"c03148f88be5414994fd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 412, \"y\": 96, \"z\": 4000, \"width\": 204, \"height\": 88, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Avg Duration (Min)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Duration (Min)\"}, \"Name\": \"fordgobike_cleaned.Avg Duration (Min)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Rata-rata Durasi (Menit)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 628.0,
+          "y": 96.0,
+          "z": 5000.0,
+          "width": 204.0,
+          "height": 88.0,
+          "tabOrder": 12,
+          "config": "{\"name\": \"6708f45f97ea41048ac9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 628, \"y\": 96, \"z\": 5000, \"width\": 204, \"height\": 88, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Avg Distance (km)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Distance (km)\"}, \"Name\": \"fordgobike_cleaned.Avg Distance (km)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Rata-rata Jarak (km)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 844.0,
+          "y": 96.0,
+          "z": 6000.0,
+          "width": 204.0,
+          "height": 88.0,
+          "tabOrder": 13,
+          "config": "{\"name\": \"7894e10f686441a69b90\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 844, \"y\": 96, \"z\": 6000, \"width\": 204, \"height\": 88, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Subscriber Share (%)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Subscriber Share (%)\"}, \"Name\": \"fordgobike_cleaned.Subscriber Share (%)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Porsi Subscriber'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1060.0,
+          "y": 96.0,
+          "z": 7000.0,
+          "width": 208.0,
+          "height": 88.0,
+          "tabOrder": 14,
+          "config": "{\"name\": \"7f7954e984c44374b4b7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1060, \"y\": 96, \"z\": 7000, \"width\": 208, \"height\": 88, \"tabOrder\": 14}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.BSFA Adoption (%)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"BSFA Adoption (%)\"}, \"Name\": \"fordgobike_cleaned.BSFA Adoption (%)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Adopsi BSFA'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 196.0,
+          "y": 196.0,
+          "z": 8000.0,
+          "width": 528.0,
+          "height": 250.0,
+          "tabOrder": 15,
+          "config": "{\"name\": \"42649f7e353843e89477\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 196, \"y\": 196, \"z\": 8000, \"width\": 528, \"height\": 250, \"tabOrder\": 15}}], \"singleVisual\": {\"visualType\": \"barChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fordgobike_cleaned.Region\", \"active\": true}], \"Series\": [{\"queryRef\": \"fordgobike_cleaned.user_type\", \"active\": true}], \"Y\": [{\"queryRef\": \"fordgobike_cleaned.Total Trips\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Region\"}, \"Name\": \"fordgobike_cleaned.Region\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"user_type\"}, \"Name\": \"fordgobike_cleaned.user_type\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}, \"Name\": \"fordgobike_cleaned.Total Trips\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'1. Volume Perjalanan per Wilayah & Tipe Pengguna'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 736.0,
+          "y": 196.0,
+          "z": 9000.0,
+          "width": 532.0,
+          "height": 250.0,
+          "tabOrder": 16,
+          "config": "{\"name\": \"d6fbc5e8a638403facb7\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 736, \"y\": 196, \"z\": 9000, \"width\": 532, \"height\": 250, \"tabOrder\": 16}}], \"singleVisual\": {\"visualType\": \"clusteredColumnChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fordgobike_cleaned.Duration_Bucket\", \"active\": true}], \"Series\": [{\"queryRef\": \"fordgobike_cleaned.user_type\", \"active\": true}], \"Y\": [{\"queryRef\": \"fordgobike_cleaned.Total Trips\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Duration_Bucket\"}, \"Name\": \"fordgobike_cleaned.Duration_Bucket\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"user_type\"}, \"Name\": \"fordgobike_cleaned.user_type\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}, \"Name\": \"fordgobike_cleaned.Total Trips\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Duration_Bucket\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'2. Distribusi Durasi Perjalanan (Menit) per Segmen'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 196.0,
+          "y": 458.0,
+          "z": 10000.0,
+          "width": 672.0,
+          "height": 248.0,
+          "tabOrder": 17,
+          "config": "{\"name\": \"6d094d4ce381475090fa\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 196, \"y\": 458, \"z\": 10000, \"width\": 672, \"height\": 248, \"tabOrder\": 17}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fordgobike_cleaned.Age_Group\", \"active\": true}], \"Y\": [{\"queryRef\": \"fordgobike_cleaned.Total Trips\"}], \"Y2\": [{\"queryRef\": \"fordgobike_cleaned.BSFA Adoption (%)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Age_Group\"}, \"Name\": \"fordgobike_cleaned.Age_Group\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}, \"Name\": \"fordgobike_cleaned.Total Trips\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"BSFA Adoption (%)\"}, \"Name\": \"fordgobike_cleaned.BSFA Adoption (%)\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Age_Group\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'3. Demografi Kelompok Usia & Tingkat Adopsi BSFA (%)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 880.0,
+          "y": 458.0,
+          "z": 11000.0,
+          "width": 388.0,
+          "height": 248.0,
+          "tabOrder": 18,
+          "config": "{\"name\": \"cb9e0f810fb1473a82e2\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 880, \"y\": 458, \"z\": 11000, \"width\": 388, \"height\": 248, \"tabOrder\": 18}}], \"singleVisual\": {\"visualType\": \"donutChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fordgobike_cleaned.member_gender\", \"active\": true}], \"Y\": [{\"queryRef\": \"fordgobike_cleaned.Total Trips\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"member_gender\"}, \"Name\": \"fordgobike_cleaned.member_gender\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}, \"Name\": \"fordgobike_cleaned.Total Trips\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}}}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'4. Komposisi Gender Pengguna'\"}}}}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "name": "ReportSectionOperations",
+      "displayName": "2. Operasional & Stasiun",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "ordinal": 1,
+      "visualContainers": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "width": 1280.0,
+          "height": 86.0,
+          "tabOrder": 999,
+          "config": "{\"name\": \"e8ca4d04a13d48969acf\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 0, \"width\": 1280, \"height\": 86, \"tabOrder\": 999}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"\"}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 0.0,
+          "y": 86.0,
+          "z": 1.0,
+          "width": 184.0,
+          "height": 634.0,
+          "tabOrder": 999,
+          "config": "{\"name\": \"e74d44bf24fa49aaa8a6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 86, \"z\": 1, \"width\": 184, \"height\": 634, \"tabOrder\": 999}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"\"}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A3063'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 14.0,
+          "y": 12.0,
+          "z": 100.0,
+          "width": 146.0,
+          "height": 62.0,
+          "tabOrder": 0,
+          "config": "{\"name\": \"4e5d732d769d4268958e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 14, \"y\": 12, \"z\": 100, \"width\": 146, \"height\": 62, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"image\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"imageUrl\": {\"expr\": {\"ResourcePackageItem\": {\"PackageName\": \"RegisteredResources\", \"PackageType\": 1, \"ItemName\": \"ford_logo.png\"}}}}}], \"imageScaling\": [{\"properties\": {\"imageScalingType\": {\"expr\": {\"Literal\": {\"Value\": \"'Fit'\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 170.0,
+          "y": 14.0,
+          "z": 200.0,
+          "width": 516.0,
+          "height": 58.0,
+          "tabOrder": 1,
+          "config": "{\"name\": \"9442d70be478493d9187\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 170, \"y\": 14, \"z\": 200, \"width\": 516, \"height\": 58, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Ford Gobike Dashboard Analytic\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"16.5pt\", \"color\": \"#FFFFFF\"}}]}, {\"textRuns\": [{\"value\": \"Analisis Operasional Stasiun, Korelasi Jarak\\u2013Durasi & Performa Armada\", \"textStyle\": {\"fontSize\": \"8.5pt\", \"color\": \"#BFDBFE\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 700.0,
+          "y": 8.0,
+          "z": 300.0,
+          "width": 348.0,
+          "height": 70.0,
+          "tabOrder": 2,
+          "config": "{\"name\": \"63d625afd1984596a598\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 700, \"y\": 8, \"z\": 300, \"width\": 348, \"height\": 70, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Region\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Region\"}, \"Name\": \"fordgobike_cleaned.Region\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'HorizontalList'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'WILAYAH'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1D4ED8'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0E468F'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_region\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1058.0,
+          "y": 8.0,
+          "z": 400.0,
+          "width": 208.0,
+          "height": 70.0,
+          "tabOrder": 3,
+          "config": "{\"name\": \"af7d3a1b79fa4682a2a6\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1058, \"y\": 8, \"z\": 400, \"width\": 208, \"height\": 70, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.user_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"user_type\"}, \"Name\": \"fordgobike_cleaned.user_type\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'HorizontalList'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'TIPE PENGGUNA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1D4ED8'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0E468F'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_usertype\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 96.0,
+          "z": 500.0,
+          "width": 164.0,
+          "height": 124.0,
+          "tabOrder": 4,
+          "config": "{\"name\": \"25eba771fe2c4575b4e3\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 96, \"z\": 500, \"width\": 164, \"height\": 124, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.bike_share_for_all_trip\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"bike_share_for_all_trip\"}, \"Name\": \"fordgobike_cleaned.bike_share_for_all_trip\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PROGRAM BSFA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_bsfa\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 230.0,
+          "z": 600.0,
+          "width": 164.0,
+          "height": 160.0,
+          "tabOrder": 5,
+          "config": "{\"name\": \"bd795544965742859379\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 230, \"z\": 600, \"width\": 164, \"height\": 160, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.member_gender\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"member_gender\"}, \"Name\": \"fordgobike_cleaned.member_gender\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'GENDER'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_gender\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 400.0,
+          "z": 700.0,
+          "width": 164.0,
+          "height": 298.0,
+          "tabOrder": 6,
+          "config": "{\"name\": \"b60a01fb4663416b9dfb\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 400, \"z\": 700, \"width\": 164, \"height\": 298, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Age_Group\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Age_Group\"}, \"Name\": \"fordgobike_cleaned.Age_Group\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'KELOMPOK USIA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_age\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 196.0,
+          "y": 96.0,
+          "z": 3000.0,
+          "width": 528.0,
+          "height": 300.0,
+          "tabOrder": 10,
+          "config": "{\"name\": \"d2c7f962e06f40ecbad8\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 196, \"y\": 96, \"z\": 3000, \"width\": 528, \"height\": 300, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"scatterChart\", \"projections\": {\"Details\": [{\"queryRef\": \"fordgobike_cleaned.start_station_name\", \"active\": true}], \"Category\": [{\"queryRef\": \"fordgobike_cleaned.Region\", \"active\": true}], \"X\": [{\"queryRef\": \"fordgobike_cleaned.Avg Distance (km)\"}], \"Y\": [{\"queryRef\": \"fordgobike_cleaned.Avg Duration (Min)\"}], \"Size\": [{\"queryRef\": \"fordgobike_cleaned.Total Trips\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"start_station_name\"}, \"Name\": \"fordgobike_cleaned.start_station_name\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Region\"}, \"Name\": \"fordgobike_cleaned.Region\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Distance (km)\"}, \"Name\": \"fordgobike_cleaned.Avg Distance (km)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Duration (Min)\"}, \"Name\": \"fordgobike_cleaned.Avg Duration (Min)\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}, \"Name\": \"fordgobike_cleaned.Total Trips\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'5. Korelasi Jarak vs Durasi per Stasiun & Wilayah (r = +0,78)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 736.0,
+          "y": 96.0,
+          "z": 4000.0,
+          "width": 532.0,
+          "height": 300.0,
+          "tabOrder": 11,
+          "config": "{\"name\": \"f4a7a002694d43c19921\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 736, \"y\": 96, \"z\": 4000, \"width\": 532, \"height\": 300, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"lineClusteredColumnComboChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fordgobike_cleaned.Bike_ID_Tier\", \"active\": true}], \"Y\": [{\"queryRef\": \"fordgobike_cleaned.Total Trips\"}], \"Y2\": [{\"queryRef\": \"fordgobike_cleaned.Avg Speed (km/h)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Bike_ID_Tier\"}, \"Name\": \"fordgobike_cleaned.Bike_ID_Tier\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Total Trips\"}, \"Name\": \"fordgobike_cleaned.Total Trips\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Speed (km/h)\"}, \"Name\": \"fordgobike_cleaned.Avg Speed (km/h)\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Bike_ID_Tier\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'6. Volume Trip & Kecepatan Rata-rata per Tier Bike ID'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 196.0,
+          "y": 408.0,
+          "z": 5000.0,
+          "width": 528.0,
+          "height": 298.0,
+          "tabOrder": 12,
+          "config": "{\"name\": \"2d2317bfa5c34721aa3b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 196, \"y\": 408, \"z\": 5000, \"width\": 528, \"height\": 298, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fordgobike_cleaned.start_station_name\", \"active\": true}], \"Y\": [{\"queryRef\": \"fordgobike_cleaned.Station Net Flow\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"start_station_name\"}, \"Name\": \"fordgobike_cleaned.start_station_name\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Station Net Flow\"}, \"Name\": \"fordgobike_cleaned.Station Net Flow\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Station Net Flow\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#10B981'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'7. Top 10 Stasiun Surplus (Penumpukan Sepeda \\u2014 Net Flow +)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"616cec5cc1ee4b0588e1\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"fordgobike_cleaned\"}}, \"Property\": \"start_station_name\"}}, \"type\": \"TopN\", \"howCreated\": \"User\", \"isHiddenInViewMode\": false, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}, {\"Name\": \"sub\", \"Type\": 2, \"Expression\": {\"Subquery\": {\"Query\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"start_station_name\"}, \"Name\": \"field\"}], \"OrderBy\": [{\"Direction\": 2, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Station Net Flow\"}}}], \"Top\": 10}}}}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"start_station_name\"}}], \"Table\": {\"SourceRef\": {\"Source\": \"sub\"}}}}}]}}]"
+        },
+        {
+          "x": 736.0,
+          "y": 408.0,
+          "z": 6000.0,
+          "width": 532.0,
+          "height": 298.0,
+          "tabOrder": 13,
+          "config": "{\"name\": \"367ad48191264401aa6e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 736, \"y\": 408, \"z\": 6000, \"width\": 532, \"height\": 298, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"clusteredBarChart\", \"projections\": {\"Category\": [{\"queryRef\": \"fordgobike_cleaned.start_station_name\", \"active\": true}], \"Y\": [{\"queryRef\": \"fordgobike_cleaned.Station Net Flow\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"start_station_name\"}, \"Name\": \"fordgobike_cleaned.start_station_name\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Station Net Flow\"}, \"Name\": \"fordgobike_cleaned.Station Net Flow\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Station Net Flow\"}}}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"dataPoint\": [{\"properties\": {\"fill\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#EF4444'\"}}}}}}}], \"labels\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'8. Top 10 Stasiun Defisit (Kekurangan Sepeda \\u2014 Net Flow -)'\"}}}}}]}}}",
+          "filters": "[{\"name\": \"4b6b88feebd04410baf0\", \"expression\": {\"Column\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"fordgobike_cleaned\"}}, \"Property\": \"start_station_name\"}}, \"type\": \"TopN\", \"howCreated\": \"User\", \"isHiddenInViewMode\": false, \"filter\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}, {\"Name\": \"sub\", \"Type\": 2, \"Expression\": {\"Subquery\": {\"Query\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"start_station_name\"}, \"Name\": \"field\"}], \"OrderBy\": [{\"Direction\": 1, \"Expression\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Station Net Flow\"}}}], \"Top\": 10}}}}], \"Where\": [{\"Condition\": {\"In\": {\"Expressions\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"start_station_name\"}}], \"Table\": {\"SourceRef\": {\"Source\": \"sub\"}}}}}]}}]"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "ReportSectionCorrelation",
+      "displayName": "3. Heatmap Korelasi",
+      "displayOption": 1,
+      "filters": "[]",
+      "height": 720.0,
+      "width": 1280.0,
+      "ordinal": 2,
+      "visualContainers": [
+        {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0,
+          "width": 1280.0,
+          "height": 86.0,
+          "tabOrder": 999,
+          "config": "{\"name\": \"5cbdb4ec14404ae6b5cc\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 0, \"z\": 0, \"width\": 1280, \"height\": 86, \"tabOrder\": 999}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"\"}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 0.0,
+          "y": 86.0,
+          "z": 1.0,
+          "width": 184.0,
+          "height": 634.0,
+          "tabOrder": 999,
+          "config": "{\"name\": \"a269540059c94c64a71d\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 0, \"y\": 86, \"z\": 1, \"width\": 184, \"height\": 634, \"tabOrder\": 999}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"\"}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0A3063'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 14.0,
+          "y": 12.0,
+          "z": 100.0,
+          "width": 146.0,
+          "height": 62.0,
+          "tabOrder": 0,
+          "config": "{\"name\": \"741c4537d2684cdb9cd1\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 14, \"y\": 12, \"z\": 100, \"width\": 146, \"height\": 62, \"tabOrder\": 0}}], \"singleVisual\": {\"visualType\": \"image\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"imageUrl\": {\"expr\": {\"ResourcePackageItem\": {\"PackageName\": \"RegisteredResources\", \"PackageType\": 1, \"ItemName\": \"ford_logo.png\"}}}}}], \"imageScaling\": [{\"properties\": {\"imageScalingType\": {\"expr\": {\"Literal\": {\"Value\": \"'Fit'\"}}}}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 170.0,
+          "y": 14.0,
+          "z": 200.0,
+          "width": 516.0,
+          "height": 58.0,
+          "tabOrder": 1,
+          "config": "{\"name\": \"7799bb257b8c4559a368\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 170, \"y\": 14, \"z\": 200, \"width\": 516, \"height\": 58, \"tabOrder\": 1}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Ford Gobike Dashboard Analytic\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"16.5pt\", \"color\": \"#FFFFFF\"}}]}, {\"textRuns\": [{\"value\": \"Heatmap Matriks Korelasi Pearson (r) Dinamis via DAX & Conditional Formatting\", \"textStyle\": {\"fontSize\": \"8.5pt\", \"color\": \"#BFDBFE\"}}]}]}}]}, \"vcObjects\": {\"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 700.0,
+          "y": 8.0,
+          "z": 300.0,
+          "width": 348.0,
+          "height": 70.0,
+          "tabOrder": 2,
+          "config": "{\"name\": \"b35915960cfa4ed4b11b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 700, \"y\": 8, \"z\": 300, \"width\": 348, \"height\": 70, \"tabOrder\": 2}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Region\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Region\"}, \"Name\": \"fordgobike_cleaned.Region\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'HorizontalList'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'WILAYAH'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1D4ED8'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0E468F'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_region\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1058.0,
+          "y": 8.0,
+          "z": 400.0,
+          "width": 208.0,
+          "height": 70.0,
+          "tabOrder": 3,
+          "config": "{\"name\": \"e0fbd4da52b643c19243\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1058, \"y\": 8, \"z\": 400, \"width\": 208, \"height\": 70, \"tabOrder\": 3}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.user_type\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"user_type\"}, \"Name\": \"fordgobike_cleaned.user_type\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'HorizontalList'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'TIPE PENGGUNA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#1D4ED8'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0E468F'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_usertype\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 96.0,
+          "z": 500.0,
+          "width": 164.0,
+          "height": 124.0,
+          "tabOrder": 4,
+          "config": "{\"name\": \"1c31e5796edc4d02874b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 96, \"z\": 500, \"width\": 164, \"height\": 124, \"tabOrder\": 4}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.bike_share_for_all_trip\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"bike_share_for_all_trip\"}, \"Name\": \"fordgobike_cleaned.bike_share_for_all_trip\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'PROGRAM BSFA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_bsfa\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 230.0,
+          "z": 600.0,
+          "width": 164.0,
+          "height": 160.0,
+          "tabOrder": 5,
+          "config": "{\"name\": \"7d6603a5ebbc428cbac9\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 230, \"z\": 600, \"width\": 164, \"height\": 160, \"tabOrder\": 5}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.member_gender\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"member_gender\"}, \"Name\": \"fordgobike_cleaned.member_gender\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'GENDER'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_gender\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 10.0,
+          "y": 400.0,
+          "z": 700.0,
+          "width": 164.0,
+          "height": 298.0,
+          "tabOrder": 6,
+          "config": "{\"name\": \"84b4a286693e47d0a16f\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 10, \"y\": 400, \"z\": 700, \"width\": 164, \"height\": 298, \"tabOrder\": 6}}], \"singleVisual\": {\"visualType\": \"slicer\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Age_Group\", \"active\": true}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Age_Group\"}, \"Name\": \"fordgobike_cleaned.Age_Group\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"data\": [{\"properties\": {\"mode\": {\"expr\": {\"Literal\": {\"Value\": \"'Basic'\"}}}}}], \"general\": [{\"properties\": {\"responsive\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"selection\": [{\"properties\": {\"selectAllCheckboxEnabled\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"singleSelect\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"header\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'KELOMPOK USIA'\"}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9.5D\"}}}}}], \"items\": [{\"properties\": {\"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#FFFFFF'\"}}}}}, \"background\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"textSize\": {\"expr\": {\"Literal\": {\"Value\": \"9D\"}}}}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"background\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#0B3B78'\"}}}}}, \"transparency\": {\"expr\": {\"Literal\": {\"Value\": \"0D\"}}}}}], \"border\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"color\": {\"solid\": {\"color\": {\"expr\": {\"Literal\": {\"Value\": \"'#3B82F6'\"}}}}}, \"radius\": {\"expr\": {\"Literal\": {\"Value\": \"6D\"}}}}}]}, \"syncGroup\": {\"groupName\": \"sync_age\", \"syncFilter\": true, \"syncVisibility\": false}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 196.0,
+          "y": 96.0,
+          "z": 3000.0,
+          "width": 810.0,
+          "height": 610.0,
+          "tabOrder": 10,
+          "config": "{\"name\": \"a364679453a54ac4a2cd\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 196, \"y\": 96, \"z\": 3000, \"width\": 810, \"height\": 610, \"tabOrder\": 10}}], \"singleVisual\": {\"visualType\": \"pivotTable\", \"projections\": {\"Rows\": [{\"queryRef\": \"VarY.Variabel\", \"active\": true}], \"Columns\": [{\"queryRef\": \"VarX.Variabel\", \"active\": true}], \"Values\": [{\"queryRef\": \"fordgobike_cleaned.Korelasi Pearson (r)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"y\", \"Entity\": \"VarY\", \"Type\": 0}, {\"Name\": \"x\", \"Entity\": \"VarX\", \"Type\": 0}, {\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"y\"}}, \"Property\": \"Variabel\"}, \"Name\": \"VarY.Variabel\"}, {\"Column\": {\"Expression\": {\"SourceRef\": {\"Source\": \"x\"}}, \"Property\": \"Variabel\"}, \"Name\": \"VarX.Variabel\"}, {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Korelasi Pearson (r)\"}, \"Name\": \"fordgobike_cleaned.Korelasi Pearson (r)\"}]}, \"drillFilterOtherVisuals\": true, \"objects\": {\"subtotals\": [{\"properties\": {\"rowSubtotals\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}, \"columnSubtotals\": {\"expr\": {\"Literal\": {\"Value\": \"false\"}}}}}], \"values\": [{\"properties\": {\"backColor\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"fordgobike_cleaned\"}}, \"Property\": \"Korelasi Warna Hex\"}}}}}, \"fontColor\": {\"solid\": {\"color\": {\"expr\": {\"Measure\": {\"Expression\": {\"SourceRef\": {\"Entity\": \"fordgobike_cleaned\"}}, \"Property\": \"Korelasi Teks Warna Hex\"}}}}}}, \"selector\": {\"data\": [{\"dataViewWildcard\": {\"matchingOption\": 1}}], \"metadata\": \"fordgobike_cleaned.Korelasi Pearson (r)\"}}]}, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Heatmap Matriks Korelasi Pearson (r) \\u2014 Gunakan Slicer untuk Hitung Ulang per Segmen'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1018.0,
+          "y": 96.0,
+          "z": 4000.0,
+          "width": 250.0,
+          "height": 96.0,
+          "tabOrder": 11,
+          "config": "{\"name\": \"63a95a476aca44c69538\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1018, \"y\": 96, \"z\": 4000, \"width\": 250, \"height\": 96, \"tabOrder\": 11}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Active Bikes\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Active Bikes\"}, \"Name\": \"fordgobike_cleaned.Active Bikes\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Armada Sepeda Aktif'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1018.0,
+          "y": 202.0,
+          "z": 5000.0,
+          "width": 250.0,
+          "height": 96.0,
+          "tabOrder": 12,
+          "config": "{\"name\": \"e04e5e9790e64debb102\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1018, \"y\": 202, \"z\": 5000, \"width\": 250, \"height\": 96, \"tabOrder\": 12}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Trips per Active Bike\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Trips per Active Bike\"}, \"Name\": \"fordgobike_cleaned.Trips per Active Bike\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Utilisasi Trip / Sepeda'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1018.0,
+          "y": 308.0,
+          "z": 6000.0,
+          "width": 250.0,
+          "height": 96.0,
+          "tabOrder": 13,
+          "config": "{\"name\": \"005122d67c7445c1bb3b\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1018, \"y\": 308, \"z\": 6000, \"width\": 250, \"height\": 96, \"tabOrder\": 13}}], \"singleVisual\": {\"visualType\": \"card\", \"projections\": {\"Values\": [{\"queryRef\": \"fordgobike_cleaned.Avg Speed (km/h)\"}]}, \"prototypeQuery\": {\"Version\": 2, \"From\": [{\"Name\": \"f\", \"Entity\": \"fordgobike_cleaned\", \"Type\": 0}], \"Select\": [{\"Measure\": {\"Expression\": {\"SourceRef\": {\"Source\": \"f\"}}, \"Property\": \"Avg Speed (km/h)\"}, \"Name\": \"fordgobike_cleaned.Avg Speed (km/h)\"}]}, \"drillFilterOtherVisuals\": true, \"vcObjects\": {\"title\": [{\"properties\": {\"show\": {\"expr\": {\"Literal\": {\"Value\": \"true\"}}}, \"text\": {\"expr\": {\"Literal\": {\"Value\": \"'Kecepatan Rata-rata (km/j)'\"}}}}}]}}}",
+          "filters": "[]"
+        },
+        {
+          "x": 1018.0,
+          "y": 414.0,
+          "z": 7000.0,
+          "width": 250.0,
+          "height": 292.0,
+          "tabOrder": 14,
+          "config": "{\"name\": \"c69c669fc30e4f36a01e\", \"layouts\": [{\"id\": 0, \"position\": {\"x\": 1018, \"y\": 414, \"z\": 7000, \"width\": 250, \"height\": 292, \"tabOrder\": 14}}], \"singleVisual\": {\"visualType\": \"textbox\", \"drillFilterOtherVisuals\": false, \"objects\": {\"general\": [{\"properties\": {\"paragraphs\": [{\"textRuns\": [{\"value\": \"Interpretasi Korelasi\", \"textStyle\": {\"fontWeight\": \"bold\", \"fontSize\": \"11.5pt\", \"color\": \"#0B3B78\"}}]}, {\"textRuns\": [{\"value\": \"1) Durasi vs Jarak: r = +0,78 (hubungan positif sangat kuat).\\n2) BSFA vs Longitude: r = +0,52 (77% trip San Jose memakai BSFA).\\n3) Kecepatan vs Round-Trip: r = -0,36 (perjalanan kembali ke stasiun sama).\\n4) Bike ID vs Kecepatan: r = +0,16 (unit >4000 lebih cepat ~15%).\\nCatatan Audit: start_time/end_time berformat MM:SS.d sehingga dikecualikan.\", \"textStyle\": {\"fontSize\": \"8.5pt\", \"color\": \"#1E293B\"}}]}]}}]}}}",
+          "filters": "[]"
+        }
+      ]
+    }
+  ]
+}
