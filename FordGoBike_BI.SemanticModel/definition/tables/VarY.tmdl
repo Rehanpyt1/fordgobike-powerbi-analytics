@@ -1,0 +1,41 @@
+table VarY
+	lineageTag: 8edf10dc-3846-4447-94f1-74c6606089a4
+
+	column Variabel
+		lineageTag: 8933563c-5cf4-422e-8635-4eae33a7c025
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Variabel]
+		sortByColumn: Urutan
+
+		annotation SummarizationSetBy = Automatic
+
+	column Urutan
+		lineageTag: e725506f-27e7-40e1-990a-ce3ccb5343b4
+		summarizeBy: sum
+		isNameInferred
+		sourceColumn: [Urutan]
+
+		annotation SummarizationSetBy = Automatic
+
+	partition VarY-partition = calculated
+		mode: import
+		source =
+				DATATABLE(
+				    "Variabel", STRING,
+				    "Urutan", INTEGER,
+				    {
+				        {"Durasi (dtk)", 1},
+				        {"Jarak (km)", 2},
+				        {"Kecepatan (km/j)", 3},
+				        {"Round-Trip", 4},
+				        {"Tahun Lahir", 5},
+				        {"Subscriber", 6},
+				        {"Pria", 7},
+				        {"Program BSFA", 8},
+				        {"Latitude", 9},
+				        {"Longitude", 10},
+				        {"Bike ID", 11}
+				    }
+				)
+

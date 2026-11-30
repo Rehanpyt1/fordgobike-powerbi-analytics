@@ -1,0 +1,463 @@
+table fordgobike_cleaned
+	lineageTag: 92d06649-8619-4c19-9696-04b9cd0014a4
+
+	measure 'Total Trips' = COUNTROWS('fordgobike_cleaned')
+		formatString: #,0
+		lineageTag: 3f7b9215-dfb0-4c11-a151-b94919e29545
+
+	measure 'Avg Duration (Min)' = AVERAGE('fordgobike_cleaned'[Duration_Min])
+		formatString: 0.00
+		lineageTag: 5a553a22-dbed-4c6f-9856-dc8363427a1e
+
+	measure 'Median Duration (Min)' = MEDIAN('fordgobike_cleaned'[Duration_Min])
+		formatString: 0.00
+		lineageTag: 162ff301-7d58-4091-8388-d7ce1bc131b6
+
+	measure 'Avg Distance (km)' = AVERAGE('fordgobike_cleaned'[Distance_km])
+		formatString: 0.00
+		lineageTag: 6f5cd6f2-c0e3-40b3-bea9-d41af3c76ce0
+
+	measure 'Avg Speed (km/h)' = AVERAGE('fordgobike_cleaned'[Speed_kmh])
+		formatString: 0.00
+		lineageTag: 6610101a-4059-44ec-a533-277f7111fb34
+
+	measure 'Subscriber Share (%)' = DIVIDE(CALCULATE([Total Trips], 'fordgobike_cleaned'[user_type] = "Subscriber"), [Total Trips], 0)
+		formatString: 0.0%
+		lineageTag: 82660ab5-85b9-413b-ad47-236180dfaad8
+
+	measure 'BSFA Adoption (%)' = DIVIDE(CALCULATE([Total Trips], 'fordgobike_cleaned'[bike_share_for_all_trip] = "Yes"), [Total Trips], 0)
+		formatString: 0.0%
+		lineageTag: a34aa2d0-b3ac-42ef-b0fe-9edef5814ee9
+
+	measure 'Round Trip Rate (%)' = DIVIDE(CALCULATE([Total Trips], 'fordgobike_cleaned'[Is_Round_Trip] = 1), [Total Trips], 0)
+		formatString: 0.00%
+		lineageTag: 665f43c0-e853-402d-aa3e-f2417092612d
+
+	measure 'Active Bikes' = DISTINCTCOUNT('fordgobike_cleaned'[bike_id])
+		formatString: #,0
+		lineageTag: fd41554b-73fc-43e7-98ca-afe6669c8420
+
+	measure 'Trips per Active Bike' = DIVIDE([Total Trips], [Active Bikes], 0)
+		formatString: 0.0
+		lineageTag: 27c35e09-b3d7-4eb4-830f-486db5380959
+
+	measure 'Station Arrivals' =
+			CALCULATE(
+			    COUNTROWS('fordgobike_cleaned'),
+			    REMOVEFILTERS('fordgobike_cleaned'[start_station_name]),
+			    TREATAS(VALUES('fordgobike_cleaned'[start_station_name]), 'fordgobike_cleaned'[end_station_name])
+			)
+		formatString: #,0
+		lineageTag: 5adc6369-9b02-4c29-97f5-c8a384e0dd63
+
+	measure 'Station Net Flow' = [Station Arrivals] - [Total Trips]
+		formatString: +#,0;-#,0;0
+		lineageTag: f7003f4c-71d3-4693-b87f-3a1d38646e24
+
+	measure 'Korelasi Pearson (r)' =
+			VAR OrdX = SELECTEDVALUE('VarX'[Urutan])
+			VAR OrdY = SELECTEDVALUE('VarY'[Urutan])
+			RETURN
+			IF(
+			    ISBLANK(OrdX) || ISBLANK(OrdY),
+			    BLANK(),
+			    IF(
+			        OrdX = OrdY,
+			        1,
+			        VAR A = MIN(OrdX, OrdY)
+			        VAR B = MAX(OrdX, OrdY)
+			        VAR PairKey = A * 100 + B
+			        VAR N = COUNTROWS('fordgobike_cleaned')
+			        VAR SumX = SWITCH(A,
+			        1, SUM('fordgobike_cleaned'[duration_sec]) * 1.0,
+			        2, SUM('fordgobike_cleaned'[Distance_km]) * 1.0,
+			        3, SUM('fordgobike_cleaned'[Speed_kmh]) * 1.0,
+			        4, SUM('fordgobike_cleaned'[Is_Round_Trip]) * 1.0,
+			        5, SUM('fordgobike_cleaned'[member_birth_year]) * 1.0,
+			        6, SUM('fordgobike_cleaned'[Is_Subscriber]) * 1.0,
+			        7, SUM('fordgobike_cleaned'[Is_Male]) * 1.0,
+			        8, SUM('fordgobike_cleaned'[Is_BSFA]) * 1.0,
+			        9, SUM('fordgobike_cleaned'[start_station_latitude]) * 1.0,
+			        10, SUM('fordgobike_cleaned'[start_station_longitude]) * 1.0,
+			        11, SUM('fordgobike_cleaned'[bike_id]) * 1.0
+			        )
+			        VAR SumY = SWITCH(B,
+			        1, SUM('fordgobike_cleaned'[duration_sec]) * 1.0,
+			        2, SUM('fordgobike_cleaned'[Distance_km]) * 1.0,
+			        3, SUM('fordgobike_cleaned'[Speed_kmh]) * 1.0,
+			        4, SUM('fordgobike_cleaned'[Is_Round_Trip]) * 1.0,
+			        5, SUM('fordgobike_cleaned'[member_birth_year]) * 1.0,
+			        6, SUM('fordgobike_cleaned'[Is_Subscriber]) * 1.0,
+			        7, SUM('fordgobike_cleaned'[Is_Male]) * 1.0,
+			        8, SUM('fordgobike_cleaned'[Is_BSFA]) * 1.0,
+			        9, SUM('fordgobike_cleaned'[start_station_latitude]) * 1.0,
+			        10, SUM('fordgobike_cleaned'[start_station_longitude]) * 1.0,
+			        11, SUM('fordgobike_cleaned'[bike_id]) * 1.0
+			        )
+			        VAR SumX2 = SWITCH(A,
+			        1, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[duration_sec]),
+			        2, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[Distance_km]),
+			        3, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[Speed_kmh]),
+			        4, SUM('fordgobike_cleaned'[Is_Round_Trip]) * 1.0,
+			        5, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[member_birth_year] * 'fordgobike_cleaned'[member_birth_year]),
+			        6, SUM('fordgobike_cleaned'[Is_Subscriber]) * 1.0,
+			        7, SUM('fordgobike_cleaned'[Is_Male]) * 1.0,
+			        8, SUM('fordgobike_cleaned'[Is_BSFA]) * 1.0,
+			        9, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[start_station_latitude] * 'fordgobike_cleaned'[start_station_latitude]),
+			        10, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[start_station_longitude] * 'fordgobike_cleaned'[start_station_longitude]),
+			        11, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[bike_id] * 1.0 * 'fordgobike_cleaned'[bike_id])
+			        )
+			        VAR SumY2 = SWITCH(B,
+			        1, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[duration_sec]),
+			        2, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[Distance_km]),
+			        3, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[Speed_kmh]),
+			        4, SUM('fordgobike_cleaned'[Is_Round_Trip]) * 1.0,
+			        5, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[member_birth_year] * 'fordgobike_cleaned'[member_birth_year]),
+			        6, SUM('fordgobike_cleaned'[Is_Subscriber]) * 1.0,
+			        7, SUM('fordgobike_cleaned'[Is_Male]) * 1.0,
+			        8, SUM('fordgobike_cleaned'[Is_BSFA]) * 1.0,
+			        9, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[start_station_latitude] * 'fordgobike_cleaned'[start_station_latitude]),
+			        10, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[start_station_longitude] * 'fordgobike_cleaned'[start_station_longitude]),
+			        11, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[bike_id] * 1.0 * 'fordgobike_cleaned'[bike_id])
+			        )
+			        VAR SumXY = SWITCH(PairKey,
+			        102, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[Distance_km]),
+			        103, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[Speed_kmh]),
+			        104, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[Is_Round_Trip]),
+			        105, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[member_birth_year]),
+			        106, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[Is_Subscriber]),
+			        107, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[Is_Male]),
+			        108, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[Is_BSFA]),
+			        109, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[start_station_latitude]),
+			        110, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[start_station_longitude]),
+			        111, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[duration_sec] * 1.0 * 'fordgobike_cleaned'[bike_id]),
+			        203, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[Speed_kmh]),
+			        204, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[Is_Round_Trip]),
+			        205, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[member_birth_year]),
+			        206, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[Is_Subscriber]),
+			        207, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[Is_Male]),
+			        208, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[Is_BSFA]),
+			        209, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[start_station_latitude]),
+			        210, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[start_station_longitude]),
+			        211, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Distance_km] * 'fordgobike_cleaned'[bike_id]),
+			        304, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[Is_Round_Trip]),
+			        305, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[member_birth_year]),
+			        306, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[Is_Subscriber]),
+			        307, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[Is_Male]),
+			        308, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[Is_BSFA]),
+			        309, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[start_station_latitude]),
+			        310, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[start_station_longitude]),
+			        311, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Speed_kmh] * 'fordgobike_cleaned'[bike_id]),
+			        405, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Round_Trip] * 1.0 * 'fordgobike_cleaned'[member_birth_year]),
+			        406, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Round_Trip] * 1.0 * 'fordgobike_cleaned'[Is_Subscriber]),
+			        407, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Round_Trip] * 1.0 * 'fordgobike_cleaned'[Is_Male]),
+			        408, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Round_Trip] * 1.0 * 'fordgobike_cleaned'[Is_BSFA]),
+			        409, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Round_Trip] * 1.0 * 'fordgobike_cleaned'[start_station_latitude]),
+			        410, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Round_Trip] * 1.0 * 'fordgobike_cleaned'[start_station_longitude]),
+			        411, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Round_Trip] * 1.0 * 'fordgobike_cleaned'[bike_id]),
+			        506, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[member_birth_year] * 'fordgobike_cleaned'[Is_Subscriber]),
+			        507, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[member_birth_year] * 'fordgobike_cleaned'[Is_Male]),
+			        508, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[member_birth_year] * 'fordgobike_cleaned'[Is_BSFA]),
+			        509, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[member_birth_year] * 'fordgobike_cleaned'[start_station_latitude]),
+			        510, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[member_birth_year] * 'fordgobike_cleaned'[start_station_longitude]),
+			        511, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[member_birth_year] * 'fordgobike_cleaned'[bike_id]),
+			        607, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Subscriber] * 1.0 * 'fordgobike_cleaned'[Is_Male]),
+			        608, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Subscriber] * 1.0 * 'fordgobike_cleaned'[Is_BSFA]),
+			        609, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Subscriber] * 1.0 * 'fordgobike_cleaned'[start_station_latitude]),
+			        610, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Subscriber] * 1.0 * 'fordgobike_cleaned'[start_station_longitude]),
+			        611, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Subscriber] * 1.0 * 'fordgobike_cleaned'[bike_id]),
+			        708, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Male] * 1.0 * 'fordgobike_cleaned'[Is_BSFA]),
+			        709, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Male] * 1.0 * 'fordgobike_cleaned'[start_station_latitude]),
+			        710, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Male] * 1.0 * 'fordgobike_cleaned'[start_station_longitude]),
+			        711, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_Male] * 1.0 * 'fordgobike_cleaned'[bike_id]),
+			        809, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_BSFA] * 1.0 * 'fordgobike_cleaned'[start_station_latitude]),
+			        810, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_BSFA] * 1.0 * 'fordgobike_cleaned'[start_station_longitude]),
+			        811, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[Is_BSFA] * 1.0 * 'fordgobike_cleaned'[bike_id]),
+			        910, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[start_station_latitude] * 'fordgobike_cleaned'[start_station_longitude]),
+			        911, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[start_station_latitude] * 'fordgobike_cleaned'[bike_id]),
+			        1011, SUMX('fordgobike_cleaned', 'fordgobike_cleaned'[start_station_longitude] * 'fordgobike_cleaned'[bike_id])
+			        )
+			        VAR MeanX = DIVIDE(SumX, N)
+			        VAR MeanY = DIVIDE(SumY, N)
+			        VAR CovXY = DIVIDE(SumXY, N) - MeanX * MeanY
+			        VAR VarXVal = DIVIDE(SumX2, N) - MeanX * MeanX
+			        VAR VarYVal = DIVIDE(SumY2, N) - MeanY * MeanY
+			        VAR Den = SQRT(MAX(0, VarXVal) * MAX(0, VarYVal))
+			        RETURN IF(N > 1 && Den > 0, DIVIDE(CovXY, Den), BLANK())
+			    )
+			)
+		formatString: 0.00
+		lineageTag: bb6aa528-383e-441f-9ee2-d034e3e7f5ea
+
+	measure 'Korelasi Warna Hex' =
+			VAR r = [Korelasi Pearson (r)]
+			RETURN SWITCH(TRUE(),
+			    ISBLANK(r), "#F8FAFC",
+			    r >= 0.70, "#B91C1C",
+			    r >= 0.45, "#DC2626",
+			    r >= 0.25, "#EF4444",
+			    r >= 0.10, "#FCA5A5",
+			    r > -0.10, "#F1F5F9",
+			    r > -0.25, "#BAE6FD",
+			    r > -0.45, "#38BDF8",
+			    r > -0.70, "#0284C7",
+			    "#0E7490"
+			)
+		lineageTag: 7813bcac-f611-43ef-9115-fc730b1c7482
+
+	measure 'Korelasi Teks Warna Hex' = VAR r = [Korelasi Pearson (r)] RETURN IF(NOT ISBLANK(r) && ABS(r) >= 0.45, "#FFFFFF", "#0F172A")
+		lineageTag: a06274bf-6ee0-41be-bea1-ea7e52ed403d
+
+	column duration_sec
+		dataType: int64
+		formatString: #,0
+		lineageTag: f5c5d558-ed33-4688-be0a-c30891d2d88f
+		summarizeBy: sum
+		sourceColumn: duration_sec
+
+	column start_time
+		dataType: string
+		lineageTag: 815d8219-80d4-430c-bf54-11d977228db7
+		summarizeBy: none
+		sourceColumn: start_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_time
+		dataType: string
+		lineageTag: 06c07e32-2a88-4e9a-96ca-e44d0abaabda
+		summarizeBy: none
+		sourceColumn: end_time
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_station_id
+		dataType: string
+		lineageTag: e9778381-aae8-4513-8ac3-225687fab022
+		summarizeBy: none
+		sourceColumn: start_station_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_station_name
+		dataType: string
+		lineageTag: afc20463-64f0-4024-8f4b-3313732e8bdd
+		summarizeBy: none
+		sourceColumn: start_station_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column start_station_latitude
+		dataType: double
+		lineageTag: 7b65e3ec-fc4a-470f-aeb4-a4911f4ce83f
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: start_station_latitude
+
+	column start_station_longitude
+		dataType: double
+		lineageTag: 0053f150-44bc-4300-a048-c06f829f7e9e
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: start_station_longitude
+
+	column end_station_id
+		dataType: string
+		lineageTag: 6c7b4353-bc37-4767-a2ea-d09ab8a2dd51
+		summarizeBy: none
+		sourceColumn: end_station_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_station_name
+		dataType: string
+		lineageTag: d14869c7-bab2-47f2-aae6-71a56754a2c4
+		summarizeBy: none
+		sourceColumn: end_station_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column end_station_latitude
+		dataType: double
+		lineageTag: a27cb5cf-badd-42c4-8bba-6867a944de92
+		dataCategory: Latitude
+		summarizeBy: none
+		sourceColumn: end_station_latitude
+
+	column end_station_longitude
+		dataType: double
+		lineageTag: 75c59b5d-53c6-4822-8774-2a0f815c32c2
+		dataCategory: Longitude
+		summarizeBy: none
+		sourceColumn: end_station_longitude
+
+	column bike_id
+		dataType: int64
+		lineageTag: 29a5362a-fe7e-4e79-87b8-1ec1498ec78c
+		summarizeBy: none
+		sourceColumn: bike_id
+
+	column user_type
+		dataType: string
+		lineageTag: 8ee88208-e1f2-4405-af48-126b0d2cd658
+		summarizeBy: none
+		sourceColumn: user_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column member_birth_year
+		dataType: double
+		formatString: 0
+		lineageTag: dc3e3717-d9a6-4c25-b238-bf64c17f2af2
+		summarizeBy: none
+		sourceColumn: member_birth_year
+
+	column member_gender
+		dataType: string
+		lineageTag: 29b4ad55-5f35-45e2-aa6a-dc9230c11067
+		summarizeBy: none
+		sourceColumn: member_gender
+
+		annotation SummarizationSetBy = Automatic
+
+	column bike_share_for_all_trip
+		dataType: string
+		lineageTag: a6828086-da01-442f-9244-0f565001efa4
+		summarizeBy: none
+		sourceColumn: bike_share_for_all_trip
+
+		annotation SummarizationSetBy = Automatic
+
+	column Duration_Min = 'fordgobike_cleaned'[duration_sec] / 60
+		dataType: double
+		formatString: 0.00
+		lineageTag: 7825d40c-f8a8-430c-b887-7e92197b82cb
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Duration_Bucket_Order = SWITCH(TRUE(), 'fordgobike_cleaned'[duration_sec] <= 300, 1, 'fordgobike_cleaned'[duration_sec] <= 600, 2, 'fordgobike_cleaned'[duration_sec] <= 900, 3, 'fordgobike_cleaned'[duration_sec] <= 1200, 4, 5)
+		dataType: int64
+		isHidden
+		lineageTag: cac48453-69c4-4522-bde3-e76bb36cdab0
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Duration_Bucket = SWITCH(TRUE(), 'fordgobike_cleaned'[duration_sec] <= 300, "1-5 mnt", 'fordgobike_cleaned'[duration_sec] <= 600, "5-10 mnt", 'fordgobike_cleaned'[duration_sec] <= 900, "10-15 mnt", 'fordgobike_cleaned'[duration_sec] <= 1200, "15-20 mnt", "20-25 mnt")
+		dataType: string
+		lineageTag: 318084e3-4211-4ad6-9644-4dc9b9775761
+		summarizeBy: none
+		sortByColumn: Duration_Bucket_Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Distance_km =
+			VAR R = 6371
+			VAR Lat1 = RADIANS('fordgobike_cleaned'[start_station_latitude])
+			VAR Lon1 = RADIANS('fordgobike_cleaned'[start_station_longitude])
+			VAR Lat2 = RADIANS('fordgobike_cleaned'[end_station_latitude])
+			VAR Lon2 = RADIANS('fordgobike_cleaned'[end_station_longitude])
+			VAR dLat = Lat2 - Lat1
+			VAR dLon = Lon2 - Lon1
+			VAR a = SIN(dLat / 2) ^ 2 + COS(Lat1) * COS(Lat2) * SIN(dLon / 2) ^ 2
+			RETURN R * 2 * ASIN(MIN(1, SQRT(a)))
+		dataType: double
+		formatString: 0.00
+		lineageTag: 13105bea-dc6a-4b3b-be25-6b920a2d5af1
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Speed_kmh = DIVIDE('fordgobike_cleaned'[Distance_km], DIVIDE('fordgobike_cleaned'[duration_sec], 3600), 0)
+		dataType: double
+		formatString: 0.00
+		lineageTag: 02df5d08-8e09-4b67-8d74-8969bfd9159b
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Is_Round_Trip = IF('fordgobike_cleaned'[start_station_name] = 'fordgobike_cleaned'[end_station_name], 1, 0)
+		dataType: int64
+		lineageTag: 84d45697-7ecd-4039-bd23-47758cd5444e
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Region = SWITCH(TRUE(), 'fordgobike_cleaned'[start_station_latitude] < 37.55, "San Jose", 'fordgobike_cleaned'[start_station_longitude] > -122.35, "East Bay", "San Francisco")
+		dataType: string
+		lineageTag: 8b0bbb7b-f9fd-4545-b322-277def69b013
+		summarizeBy: none
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age_2019 = INT(2019 - 'fordgobike_cleaned'[member_birth_year])
+		dataType: int64
+		lineageTag: 8af82467-fc29-4841-b0af-b23d212c1e04
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age_Group_Order = SWITCH(TRUE(), 'fordgobike_cleaned'[Age_2019] <= 24, 1, 'fordgobike_cleaned'[Age_2019] <= 34, 2, 'fordgobike_cleaned'[Age_2019] <= 44, 3, 'fordgobike_cleaned'[Age_2019] <= 54, 4, 5)
+		dataType: int64
+		isHidden
+		lineageTag: 634d28cf-40da-419b-9b7e-beb43158ca32
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Age_Group = SWITCH(TRUE(), 'fordgobike_cleaned'[Age_2019] <= 24, "18-24", 'fordgobike_cleaned'[Age_2019] <= 34, "25-34", 'fordgobike_cleaned'[Age_2019] <= 44, "35-44", 'fordgobike_cleaned'[Age_2019] <= 54, "45-54", "55+")
+		dataType: string
+		lineageTag: 2f350a32-98ad-431b-bb50-14fe75fd4aca
+		summarizeBy: none
+		sortByColumn: Age_Group_Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bike_ID_Tier_Order = SWITCH(TRUE(), 'fordgobike_cleaned'[bike_id] <= 2000, 1, 'fordgobike_cleaned'[bike_id] <= 4000, 2, 'fordgobike_cleaned'[bike_id] <= 5500, 3, 4)
+		dataType: int64
+		isHidden
+		lineageTag: 0f50d557-1149-464d-bd1b-da2c9290395c
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Bike_ID_Tier = SWITCH(TRUE(), 'fordgobike_cleaned'[bike_id] <= 2000, "1-2000", 'fordgobike_cleaned'[bike_id] <= 4000, "2001-4000", 'fordgobike_cleaned'[bike_id] <= 5500, "4001-5500", "5501+")
+		dataType: string
+		lineageTag: 521e85a1-9070-486b-8f2e-be8f11d8059c
+		summarizeBy: none
+		sortByColumn: Bike_ID_Tier_Order
+
+		annotation SummarizationSetBy = Automatic
+
+	column Is_Subscriber = IF('fordgobike_cleaned'[user_type] = "Subscriber", 1, 0)
+		dataType: int64
+		lineageTag: 124b05a1-8665-4628-b3be-7b2a52b671ee
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Is_Male = IF('fordgobike_cleaned'[member_gender] = "Male", 1, 0)
+		dataType: int64
+		lineageTag: 117875dc-5d2f-46de-8245-ac5951c65218
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	column Is_BSFA = IF('fordgobike_cleaned'[bike_share_for_all_trip] = "Yes", 1, 0)
+		dataType: int64
+		lineageTag: d86e1ad9-1d8c-4dcc-a3a6-bb93044fdc32
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fordgobike_cleaned-partition = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\\Users\\user\\.gemini\\antigravity\\scratch\\fordgobike_powerbi\\fordgobike_cleaned.csv"),[Delimiter=",", Columns=16, Encoding=65001, QuoteStyle=QuoteStyle.Csv]),
+				    #"Promoted Headers" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Changed Type" = Table.TransformColumnTypes(#"Promoted Headers",{{"duration_sec", Int64.Type}, {"start_time", type text}, {"end_time", type text}, {"start_station_id", type text}, {"start_station_name", type text}, {"start_station_latitude", type number}, {"start_station_longitude", type number}, {"end_station_id", type text}, {"end_station_name", type text}, {"end_station_latitude", type number}, {"end_station_longitude", type number}, {"bike_id", Int64.Type}, {"user_type", type text}, {"member_birth_year", type number}, {"member_gender", type text}, {"bike_share_for_all_trip", type text}}, "en-US")
+				in
+				    #"Changed Type"
+
