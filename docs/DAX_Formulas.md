@@ -1,6 +1,6 @@
 # Dokumentasi Rumus DAX Power BI — Ford GoBike BI
 
-Seluruh formula di bawah terpasang di dalam model semantik [`FordGoBike_BI.SemanticModel/model.bim`](../FordGoBike_BI.SemanticModel/model.bim) pada tabel fakta `fordgobike_cleaned` serta dua tabel parameter (`VarX` dan `VarY`).
+Seluruh formula di bawah terpasang di dalam model semantik TMDL [`FordGoBike_BI.SemanticModel/definition/tables/`](../FordGoBike_BI.SemanticModel/definition/tables/) pada tabel fakta [`fordgobike_cleaned.tmdl`](../FordGoBike_BI.SemanticModel/definition/tables/fordgobike_cleaned.tmdl), tabel pre-computed [`Correlation_Matrix.tmdl`](../FordGoBike_BI.SemanticModel/definition/tables/Correlation_Matrix.tmdl), serta dua tabel parameter ([`VarX.tmdl`](../FordGoBike_BI.SemanticModel/definition/tables/VarX.tmdl) dan [`VarY.tmdl`](../FordGoBike_BI.SemanticModel/definition/tables/VarY.tmdl)).
 
 ---
 
@@ -166,49 +166,86 @@ CALCULATE(
 Station Net Flow = [Station Arrivals] - [Total Trips]
 ```
 
-### Heatmap Matriks Korelasi Dinamis pada Visual Matrix (`pivotTable`)
-Menggunakan dua tabel parameter terpisah (`VarX` untuk Columns, `VarY` untuk Rows):
+### Heatmap Matriks Korelasi pada Visual Matrix (`pivotTable` Halaman 3)
+Visual Matrix Heatmap di Halaman 3 terikat langsung ke tabel pre-computed `Correlation_Matrix` (`1.089` baris: `11 × 11` pasangan variabel untuk `9` segmen filter — `Semua Data`, `San Francisco`, `East Bay`, `San Jose`, `Subscriber`, `Customer`, `BSFA: Yes`, `Gender: Male`, `Gender: Female`) agar merender instan tanpa batas memori `Query has exceeded the available resources`. Measure mendeteksi otomatis filter halaman (atau slicer `SEGMEN HEATMAP`):
+
+```dax
+Heatmap Korelasi (r) =
+VAR HasReg = ISFILTERED('fordgobike_cleaned'[Region]) && HASONEVALUE('fordgobike_cleaned'[Region])
+VAR HasUT = ISFILTERED('fordgobike_cleaned'[user_type]) && HASONEVALUE('fordgobike_cleaned'[user_type])
+VAR HasBSFA = ISFILTERED('fordgobike_cleaned'[bike_share_for_all_trip]) && HASONEVALUE('fordgobike_cleaned'[bike_share_for_all_trip])
+VAR HasGen = ISFILTERED('fordgobike_cleaned'[member_gender]) && HASONEVALUE('fordgobike_cleaned'[member_gender])
+VAR AutoSeg =
+    IF(HasReg, SELECTEDVALUE('fordgobike_cleaned'[Region]),
+    IF(HasUT, SELECTEDVALUE('fordgobike_cleaned'[user_type]),
+    IF(HasBSFA && SELECTEDVALUE('fordgobike_cleaned'[bike_share_for_all_trip]) = "Yes", "BSFA: Yes",
+    IF(HasGen && SELECTEDVALUE('fordgobike_cleaned'[member_gender]) = "Male", "Gender: Male",
+    IF(HasGen && SELECTEDVALUE('fordgobike_cleaned'[member_gender]) = "Female", "Gender: Female",
+    "Semua Data")))))
+VAR SelSeg = SELECTEDVALUE('Correlation_Matrix'[Segment], AutoSeg)
+VAR RawVal = CALCULATE(AVERAGE('Correlation_Matrix'[Pearson_r]), 'Correlation_Matrix'[Segment] = SelSeg)
+RETURN IF(RawVal = 999 || ISBLANK(RawVal), BLANK(), RawVal)
+
+Heatmap Warna Hex =
+VAR HasReg = ISFILTERED('fordgobike_cleaned'[Region]) && HASONEVALUE('fordgobike_cleaned'[Region])
+VAR HasUT = ISFILTERED('fordgobike_cleaned'[user_type]) && HASONEVALUE('fordgobike_cleaned'[user_type])
+VAR HasBSFA = ISFILTERED('fordgobike_cleaned'[bike_share_for_all_trip]) && HASONEVALUE('fordgobike_cleaned'[bike_share_for_all_trip])
+VAR HasGen = ISFILTERED('fordgobike_cleaned'[member_gender]) && HASONEVALUE('fordgobike_cleaned'[member_gender])
+VAR AutoSeg =
+    IF(HasReg, SELECTEDVALUE('fordgobike_cleaned'[Region]),
+    IF(HasUT, SELECTEDVALUE('fordgobike_cleaned'[user_type]),
+    IF(HasBSFA && SELECTEDVALUE('fordgobike_cleaned'[bike_share_for_all_trip]) = "Yes", "BSFA: Yes",
+    IF(HasGen && SELECTEDVALUE('fordgobike_cleaned'[member_gender]) = "Male", "Gender: Male",
+    IF(HasGen && SELECTEDVALUE('fordgobike_cleaned'[member_gender]) = "Female", "Gender: Female",
+    "Semua Data")))))
+VAR SelSeg = SELECTEDVALUE('Correlation_Matrix'[Segment], AutoSeg)
+RETURN CALCULATE(MAX('Correlation_Matrix'[Color_Hex]), 'Correlation_Matrix'[Segment] = SelSeg)
+
+Heatmap Teks Warna Hex =
+VAR HasReg = ISFILTERED('fordgobike_cleaned'[Region]) && HASONEVALUE('fordgobike_cleaned'[Region])
+VAR HasUT = ISFILTERED('fordgobike_cleaned'[user_type]) && HASONEVALUE('fordgobike_cleaned'[user_type])
+VAR HasBSFA = ISFILTERED('fordgobike_cleaned'[bike_share_for_all_trip]) && HASONEVALUE('fordgobike_cleaned'[bike_share_for_all_trip])
+VAR HasGen = ISFILTERED('fordgobike_cleaned'[member_gender]) && HASONEVALUE('fordgobike_cleaned'[member_gender])
+VAR AutoSeg =
+    IF(HasReg, SELECTEDVALUE('fordgobike_cleaned'[Region]),
+    IF(HasUT, SELECTEDVALUE('fordgobike_cleaned'[user_type]),
+    IF(HasBSFA && SELECTEDVALUE('fordgobike_cleaned'[bike_share_for_all_trip]) = "Yes", "BSFA: Yes",
+    IF(HasGen && SELECTEDVALUE('fordgobike_cleaned'[member_gender]) = "Male", "Gender: Male",
+    IF(HasGen && SELECTEDVALUE('fordgobike_cleaned'[member_gender]) = "Female", "Gender: Female",
+    "Semua Data")))))
+VAR SelSeg = SELECTEDVALUE('Correlation_Matrix'[Segment], AutoSeg)
+RETURN CALCULATE(MAX('Correlation_Matrix'[Text_Hex]), 'Correlation_Matrix'[Segment] = SelSeg)
+```
+
+### Korelasi Pearson Dinamis (Pure VertiPaq Storage Engine di `fordgobike_cleaned`)
+Untuk kebutuhan irisan dinamis dengan `VarX` dan `VarY`, measure `Korelasi Pearson (r)` di `fordgobike_cleaned.tmdl` memakai identitas aljabar $\text{Cov}(X,Y) = E[XY] - E[X]E[Y]$ berbasis `SUM`/`SUMX` langsung ke kolom VertiPaq dan `PairKey = MIN(OrdX, OrdY) * 100 + MAX(OrdX, OrdY)` (tanpa materialisasi `ADDCOLUMNS`):
+
 ```dax
 Korelasi Pearson (r) =
-VAR SelX = SELECTEDVALUE('VarX'[Variabel])
-VAR SelY = SELECTEDVALUE('VarY'[Variabel])
-VAR Tbl =
-    ADDCOLUMNS(
-        'fordgobike_cleaned',
-        "@X", SWITCH(SelX,
-            "Durasi (dtk)", 'fordgobike_cleaned'[duration_sec],
-            "Jarak (km)", 'fordgobike_cleaned'[Distance_km],
-            "Kecepatan (km/j)", 'fordgobike_cleaned'[Speed_kmh],
-            "Round-Trip", 'fordgobike_cleaned'[Is_Round_Trip],
-            "Tahun Lahir", 'fordgobike_cleaned'[member_birth_year],
-            "Subscriber", 'fordgobike_cleaned'[Is_Subscriber],
-            "Pria", 'fordgobike_cleaned'[Is_Male],
-            "Program BSFA", 'fordgobike_cleaned'[Is_BSFA],
-            "Latitude", 'fordgobike_cleaned'[start_station_latitude],
-            "Longitude", 'fordgobike_cleaned'[start_station_longitude],
-            "Bike ID", 'fordgobike_cleaned'[bike_id]
-        ),
-        "@Y", SWITCH(SelY,
-            "Durasi (dtk)", 'fordgobike_cleaned'[duration_sec],
-            "Jarak (km)", 'fordgobike_cleaned'[Distance_km],
-            "Kecepatan (km/j)", 'fordgobike_cleaned'[Speed_kmh],
-            "Round-Trip", 'fordgobike_cleaned'[Is_Round_Trip],
-            "Tahun Lahir", 'fordgobike_cleaned'[member_birth_year],
-            "Subscriber", 'fordgobike_cleaned'[Is_Subscriber],
-            "Pria", 'fordgobike_cleaned'[Is_Male],
-            "Program BSFA", 'fordgobike_cleaned'[Is_BSFA],
-            "Latitude", 'fordgobike_cleaned'[start_station_latitude],
-            "Longitude", 'fordgobike_cleaned'[start_station_longitude],
-            "Bike ID", 'fordgobike_cleaned'[bike_id]
-        )
+VAR OrdX = SELECTEDVALUE('VarX'[Urutan])
+VAR OrdY = SELECTEDVALUE('VarY'[Urutan])
+RETURN
+IF(
+    ISBLANK(OrdX) || ISBLANK(OrdY),
+    BLANK(),
+    IF(
+        OrdX = OrdY,
+        1,
+        VAR A = MIN(OrdX, OrdY)
+        VAR B = MAX(OrdX, OrdY)
+        VAR PairKey = A * 100 + B
+        VAR N = COUNTROWS('fordgobike_cleaned')
+        -- SumX, SumY (SUM kolom A dan B * 1.0), SumX2, SumY2 (SUMX kuadrat),
+        -- serta SumXY (SWITCH(PairKey, 102..1011, SUMX(...)))
+        VAR MeanX = DIVIDE(SumX, N)
+        VAR MeanY = DIVIDE(SumY, N)
+        VAR CovXY = DIVIDE(SumXY, N) - MeanX * MeanY
+        VAR VarXVal = DIVIDE(SumX2, N) - MeanX * MeanX
+        VAR VarYVal = DIVIDE(SumY2, N) - MeanY * MeanY
+        VAR Den = SQRT(MAX(0, VarXVal) * MAX(0, VarYVal))
+        RETURN IF(N > 1 && Den > 0, DIVIDE(CovXY, Den), BLANK())
     )
-VAR MeanX = AVERAGEX(Tbl, [@X])
-VAR MeanY = AVERAGEX(Tbl, [@Y])
-VAR Num = SUMX(Tbl, ([@X] - MeanX) * ([@Y] - MeanY))
-VAR DenX = SUMX(Tbl, ([@X] - MeanX) ^ 2)
-VAR DenY = SUMX(Tbl, ([@Y] - MeanY) ^ 2)
-VAR Den = SQRT(DenX * DenY)
-RETURN IF(NOT ISBLANK(SelX) && NOT ISBLANK(SelY) && Den > 0, DIVIDE(Num, Den), BLANK())
+)
 
 Korelasi Warna Hex =
 VAR r = [Korelasi Pearson (r)]
